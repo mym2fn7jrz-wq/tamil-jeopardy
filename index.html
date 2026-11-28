@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101a38"><title>இலக்கணச் சவால் · Tamil Grammar Jeopardy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+ <div class="brand"><span class="brand-icon" aria-hidden="true">அ</span><div><p class="eyebrow">TAMIL SCHOOL · EXPO</p><h1>இலக்கணச் சவால்</h1><p class="subtitle">Tamil Grammar Jeopardy</p></div></div>
+ <div class="header-actions"><button id="fullscreen" class="quiet">Full screen</button><button id="reset" class="quiet">புதிய சுற்று <span>New round</span></button></div>
+</header>
+<main>
+ <section class="board-intro"><div><h2>உங்கள் சவாலைத் தேர்ந்தெடுங்கள்</h2><p>Choose a category and a question. Discuss your answer with the student host.</p></div><div class="progress"><strong id="count">0 / 30</strong><span>completed</span></div></section>
+ <nav aria-label="Challenge level" id="levels"><button data-level="all" class="active" aria-pressed="true">அனைத்தும் <span>All levels</span></button><button data-level="0" aria-pressed="false">ஆரம்பம் <span>Beginner</span></button><button data-level="1" aria-pressed="false">சவால் <span>Challenge</span></button><button data-level="2" aria-pressed="false">வல்லுநர் <span>Expert</span></button></nav>
+ <div class="board-scroll"><section id="board" class="board" aria-label="Jeopardy question board"></section></div>
+ <footer><span><i></i> 30 questions · 5 grammar categories</span><span id="status" role="status">Ready to play</span></footer>
+</main>
+<dialog id="questionDialog" aria-labelledby="questionTitle">
+ <div class="question-top"><span id="questionMeta"></span><button id="close" class="icon-button" aria-label="Close question">✕</button></div>
+ <div class="question-body"><p id="task" class="task"></p><h2 id="questionTitle"></h2><div id="choices" class="choices" role="group" aria-label="Answer choices"></div><div id="hint" class="hint" hidden></div><section id="answer" class="answer" hidden><p class="eyebrow">விடை · ANSWER / MODEL ANSWER</p><h3 id="answerText"></h3><p id="explanation"></p><p class="host-note">For open answers, the host can accept other grammatically correct responses that meet the question.</p></section></div>
+ <div class="question-actions"><button id="showHint" class="quiet">குறிப்பு <span>Hint</span></button><button id="reveal" class="primary">விடையைக் காட்டு <span>Reveal answer</span></button><button id="complete" class="primary" hidden>முடிந்தது <span>Complete question</span></button></div>
+</dialog>
+<dialog id="resetDialog" aria-labelledby="resetTitle"><div class="question-body"><h2 id="resetTitle">புதிய சுற்றைத் தொடங்கலாமா?</h2><p>Start a new round? This clears completed questions across all levels.</p><div class="question-actions"><button id="cancelReset" class="quiet">Cancel</button><button id="confirmReset" class="primary">Start new round</button></div></div></dialog>
+<script src="questions.js"></script><script src="app.js"></script>
+</body></html>
